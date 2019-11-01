@@ -1,6 +1,6 @@
-Welcome to the Aesop wiki!
+Welcome! 
 
-## Aesop Design Documents
+# Aesop Design Documents
 
  * [MVP List](https://github.com/kellyk525/Aesop/wiki/Sample-State)
  * [Schema](https://github.com/kellyk525/Aesop/wiki/Schema)
