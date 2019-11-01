@@ -10,9 +10,14 @@ Welcome to the Aesop wiki!
 | 'first_name'      | string    | not null                  |
 | 'last-name'       | string    | not null                  |
 | 'email'           | string    | not null                  |
-| 'birthday'        | string    | not null                  |
+| 'title'           | string    | not null                  |
 | 'password_digest' | string    | not null                  |
 | 'session_token'   | string    | not null, indexed, unique |
+| 'created_at'      | datetime  | not null                  |
+| 'updated_at'      | datetime  | not null                  |
+
+* index on 'email', unique: true
+* index on 'session_token', unique: true
 
 ## cart items
 
@@ -21,6 +26,13 @@ Welcome to the Aesop wiki!
 | 'id'         | integer   | not null, primary key |
 | 'user_id'    | integer   | not null              |
 | 'product_id' | integer   | not null              |
+| 'created_at' | datetime  | not null              |
+| 'updated_at' | datetime  | not null              |
+
+* 'user_id' references 'users'
+* index on 'user_id'
+* 'product_id' references 'products'
+* index on 'product_id'
 
 ## products
 
