@@ -33,18 +33,28 @@ Welcome to the Aesop wiki!
 * index on `user_id`
 * `product_id` references `products`
 * index on `product_id`
+** color
 
 ## products
 
 | column name          | data type | details               |
 |----------------------|-----------|-----------------------|
-| 'id'                 | integer   | not null, primary key |
-| 'name'               | string    | not null              |
-| 'color'              | string    | not null              |
-| 'size'               | string    | not null              |
-| 'price'              | string    | not null              |
-| 'category'           | string    | not null              |
-| 'ingredients'        | text      | not null              |
-| 'how_to_use_product' | string    | not null              |
+| `id`                 | integer   | not null, primary key |
+| `name`               | string    | not null              |
+| `size`               | string    | not null              |
+| `price`              | float     | not null              |
+| `category`           | string    | not null              |
+| `description`        | text      | not null              |
+| `skin_feel`          | string    |                       | -- not required for some (replaces aroma)
+| `aroma`              | string    |                       | -- not required for some (replaces skin_feel)
+| `application`        | string    |                       | -- may not need (same content as 'how_to_use'
+| `key_ingredients`    | text      | not null              |
+| 'how_to_use'         | text      | not null              |
+| 'dosage'             | string    | not null              |
+| 'texture'            | string    | not null              |
+
+* index on `name`
+* index on `category`
+*
 
 [Link to description](https://GitHub.com)
