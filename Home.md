@@ -73,4 +73,11 @@ Welcome to the Aesop wiki!
 * index on `scent_profile`
 * index on `gifts_for`
 
-[Link to description](https://GitHub.com)
+## Aesop Design Documents
+
+[Sample State](https://github.com/kellyk525/Aesop/wiki/Sample-State)
+[Schema](https://github.com/kellyk525/Aesop/wiki/Sample-State)
+[MVP List](https://github.com/kellyk525/Aesop/wiki/Home/_edit)
+[Frontend routes and components](https://github.com/kellyk525/Aesop/wiki/Home/_edit)
+[Backend routes](https://github.com/kellyk525/Aesop/wiki/Home/_edit)
+
