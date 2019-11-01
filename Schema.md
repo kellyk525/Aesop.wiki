@@ -1,5 +1,3 @@
-Welcome to the Aesop wiki!
-
 # Database Schema
 
 ## `users`
