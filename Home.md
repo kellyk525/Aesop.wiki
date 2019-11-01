@@ -75,9 +75,8 @@ Welcome to the Aesop wiki!
 
 ## Aesop Design Documents
 
-[Sample State](https://github.com/kellyk525/Aesop/wiki/Sample-State)
-[Schema](https://github.com/kellyk525/Aesop/wiki/Sample-State)
-[MVP List](https://github.com/kellyk525/Aesop/wiki/Home/_edit)
-[Frontend routes and components](https://github.com/kellyk525/Aesop/wiki/Home/_edit)
-[Backend routes](https://github.com/kellyk525/Aesop/wiki/Home/_edit)
-
+[MVP List](https://github.com/kellyk525/Aesop/wiki/Sample-State)<Enter>
+[Schema](https://github.com/kellyk525/Aesop/wiki/Schema)<Enter>
+[Sample State](https://github.com/kellyk525/Aesop/wiki/Sample-State)<Enter>
+[Frontend routes and components](https://github.com/kellyk525/Aesop/wiki/Home/_edit)<Enter>
+[Backend routes](https://github.com/kellyk525/Aesop/wiki/Home/_edit)<Enter>
