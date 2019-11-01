@@ -6,7 +6,7 @@ Welcome to the Aesop wiki!
 
 | column name       | data type | details                   |
 |-------------------|-----------|---------------------------|
-| 'id'              | integer   | not null, primary key     |
+| `id`              | integer   | not null, primary key     |
 | 'first_name'      | string    | not null                  |
 | 'last-name'       | string    | not null                  |
 | 'email'           | string    | not null                  |
