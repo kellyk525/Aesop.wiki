@@ -5,48 +5,48 @@
 		1: { 
 		   id: 1,
 		   email: "kelly@gmail.com",
-		   first_name: "Kelly",
-		   last_name: "Ku"
+		   firstName: "Kelly",
+		   lastName: "Ku"
 	        },
 		2: {
 		   id: 2,
 		   email: "jihye@gmail.com",
-		   first_name: "Jihye",
-		   last_name: "Ku"
+		   firstName: "Jihye",
+		   lastName: "Ku"
 		}
 	     },
              products: {
 		1: { 
 		   id: 1, 
 		   category: ‘skin’,
-		   sub_category: ‘hydrate’,
-		   skin_concern: ‘mature’
+		   subCategory: ‘hydrate’,
+		   skinConcern: ‘mature’
 		},
 		2: { 
 		   id: 2,
 		   name: ‘classic conditioner’,
 		   category: ‘hair’,
-		   sub_category: ‘condition’,
-		   hair_type: ‘normal’,
-		   scalp_type: ‘normal’
+		   subCategory: ‘condition’,
+		   hairType: ‘normal’,
+		   scalpType: ‘normal’
 		},
 		3: { 
 		   id: 3,
 		   category: ‘fragrance’,
-		   sub_category: ‘tacit’
+		   subCategory: ‘tacit’
 		}
 	     },
              cartItems: {
 		1: { 
 		   id: 1,
-		   user_id: 1,
-		   product_id: 1,
+		   userId: 1,
+		   productId: 1,
 		   quantity: 2,
  		},
 		2: { 
 		   id: 2,
-		   user_id: 2,
-		   product_id: 1,
+		   userId: 2,
+		   productId: 1,
 		   quantity: 5,
  		}	
 	     },
